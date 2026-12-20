@@ -4,7 +4,7 @@ A role-based online test platform built with PHP and MariaDB for NMIMS Hyderabad
 
 The app is built to run on a campus LAN behind Apache httpd, and needs no rewrite to move to a public web host.
 
-![License](https://img.shields.io/badge/license-AGPL%203.0-blue.svg)
+![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-purple.svg)
 ![MariaDB](https://img.shields.io/badge/MariaDB-10.5%2B-orange.svg)
 ![Tests](https://github.com/aarushchaudhary/nmims_quiz_app/actions/workflows/release.yml/badge.svg)
@@ -699,9 +699,23 @@ Known limits: any non-student role (including every faculty member) can read eve
 
 ## 📝 License
 
-GNU Affero General Public License v3.0 (AGPL-3.0). See [LICENSE](LICENSE).
+Apache License, Version 2.0 (Apache-2.0). See [LICENSE](LICENSE).
 
-In short: you may use, change and share this app, but if you run a modified version that people use over a network (for example as a hosted quiz site), you must offer those users the source code of your version under the same licence.
+```
+Copyright 2026 Aarush Chaudhary
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
 
 ## 👨‍💻 Author
 
