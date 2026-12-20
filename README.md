@@ -702,7 +702,7 @@ Known limits: any non-student role (including every faculty member) can read eve
 Apache License, Version 2.0 (Apache-2.0). See [LICENSE](LICENSE).
 
 ```
-Copyright 2025-2026 Aarush Chaudhary
+Copyright 2025-2026 Aarush Chaudhary, Arnav Kalra
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
